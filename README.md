@@ -1,61 +1,89 @@
-<a href="https://aminebayar.dev"><img src="assets/hero.svg" width="100%" alt="Mohamed Amine Bayar, AI Engineer at ESPRIT. Looking for a 6-month PFE internship from February 2027." /></a>
+<a href="https://aminebayar.dev"><img src="assets/banner.svg" width="100%" alt="Mohamed Amine Bayar, AI Engineer: LLM agents, retrieval and evaluation." /></a>
 
 <p align="center">
-  <a href="https://aminebayar.dev"><img src="https://img.shields.io/badge/Read%20the%20chapters-aminebayar.dev-ef3b2d?style=for-the-badge&labelColor=0b0d12" alt="Portfolio: aminebayar.dev" /></a>
+  <a href="https://aminebayar.dev"><img src="https://img.shields.io/badge/Portfolio-aminebayar.dev-ef3b2d?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0d12" alt="Portfolio: aminebayar.dev" /></a>
   <a href="https://linkedin.com/in/amine-bayar"><img src="https://img.shields.io/badge/LinkedIn-amine--bayar-0b0d12?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mohamedamine.bayar@outlook.com"><img src="https://img.shields.io/badge/Email-write%20to%20me-0b0d12?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+  <a href="mailto:mohamedamine.bayar@outlook.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0b0d12?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-6--month%20PFE%20internship%20%C2%B7%20Feb%202027-ffd400?style=for-the-badge&labelColor=0b0d12" alt="Open to a 6-month PFE internship from February 2027" />
 </p>
 
-AI Engineering student at **ESPRIT** building AI systems end to end: LangGraph agents, retrieval
-and RAG, and the evaluation that proves they work. Looking for a **6-month end-of-studies (PFE)
-internship from February 2027**.
+## 👋 About me
 
-<br/>
+I'm an AI Engineering student at **ESPRIT** (Tunisia) who likes building AI systems end to end:
+from data and retrieval, through LLM agents, to an API, a UI and a CI pipeline that checks the numbers.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-side-quests.svg" />
-  <img src="assets/ch-side-quests-light.svg" width="100%" alt="Chapter 01: Side quests" />
-</picture>
+- 🧠 I build **multi-agent LLM systems** with LangGraph and **RAG pipelines** with LangChain, FAISS and pgvector.
+- 📏 I care about **evaluation first**: a measured baseline, then every improvement shown as a delta.
+- 🏥 Recent focus: **AI for healthcare**, including emergency-department patient routing and clinical trial matching.
+- 🎯 Looking for a **6-month end-of-studies (PFE) internship in AI engineering, from February 2027**.
 
-<a href="https://github.com/MohamedAmineBayar1/clinical-trial-matcher"><img src="assets/ep07-clinical-trial-matcher.svg" width="100%" alt="EP.07 Clinical Trial Matcher: matches patients to clinical trials, with proof. 100% evidence quotes verified verbatim, 0.553 nDCG@10 after re-ranking, 8,930 trials in the eval corpus." /></a>
+## 🚀 Featured projects
 
-<p>
-  <a href="https://github.com/MohamedAmineBayar1/footage-finder"><img src="assets/ep08-footage-finder.svg" width="49%" alt="EP.08 Footage Finder: from script to stock-footage video, end to end on your machine." /></a>
-  <a href="https://episodle.me"><img src="assets/ep09-episodle.svg" width="49%" alt="EP.09 Episodle: guess the TV show from 6 screenshots. About 250 curated TV shows." /></a>
-</p>
+### 🩺 [Clinical Trial Matcher](https://github.com/MohamedAmineBayar1/clinical-trial-matcher)
 
-<br/>
+Matches a synthetic patient description to ClinicalTrials.gov trials, then judges every
+inclusion/exclusion criterion as `met` / `not_met` / `unknown` with an evidence quote checked verbatim.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-journey.svg" />
-  <img src="assets/ch-journey-light.svg" width="100%" alt="Chapter 02: Journey" />
-</picture>
+- BM25 and pgvector retrieval with hard age/sex/status filters over **8,930 trials**, then a **LangGraph** agent per trial.
+- Evaluated on the **TREC 2021 Clinical Trials** benchmark: filters raised nDCG@10 from **0.511 → 0.532**;
+  **79%** trial-level agreement with expert labels over 120 trials and 3,024 criteria.
+- Provider-agnostic LLM layer, versioned prompts with disk caching, FastAPI + Streamlit, Docker, and an evaluation gate in CI.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/journey.svg" />
-  <img src="assets/journey-light.svg" width="100%" alt="AI Engineering Intern at ESPRIT (2026), AI Immersion Intern at ESPRIT (2025), Odoo Developer Intern at WeDo Consult (2023), AI Engineering degree at ESPRIT (2024 to now)." />
-</picture>
+`Python` `LangGraph` `PostgreSQL/pgvector` `BM25` `FastAPI` `Streamlit` `Docker` `GitHub Actions`
 
-<br/>
+### 🎬 [Footage Finder](https://github.com/MohamedAmineBayar1/footage-finder)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-abilities.svg" />
-  <img src="assets/ch-abilities-light.svg" width="100%" alt="Chapter 03: Abilities" />
-</picture>
+A local script-to-timeline editor: it finds stock footage for each line of narration (Pixabay,
+Wikimedia Commons, Internet Archive), builds captions and renders a YouTube-ready MP4.
+Uses an LLM through any OpenAI-compatible API.
 
-<img src="assets/abilities.svg" width="100%" alt="AI and LLM systems, MLOps and deployment, languages, data and apps, databases, ways of working." />
+`Python` `FFmpeg` `LLMs` `OpenAI-compatible APIs`
 
-<br/>
+### 📺 [Episodle](https://github.com/MohamedAmineBayar1/episodle) · [play it live](https://episodle.me)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-final.svg" />
-  <img src="assets/ch-final-light.svg" width="100%" alt="Chapter 04: Final chapter" />
-</picture>
+A daily TV-show guessing game: everyone gets the same mystery episode and has six guesses to
+name the show from its screenshots.
 
-<a href="https://aminebayar.dev"><img src="assets/final.svg" width="100%" alt="Let's build something together! Open to a 6-month end-of-studies internship from February 2027." /></a>
+`TypeScript` `Next.js` `React` `Tailwind CSS` `TMDb API` `Cloudflare Pages`
 
-<p align="center">
-  <a href="mailto:mohamedamine.bayar@outlook.com"><img src="https://img.shields.io/badge/Write%20to%20me-ef3b2d?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Write to me" /></a>
-  <a href="https://linkedin.com/in/amine-bayar"><img src="https://img.shields.io/badge/LinkedIn-0b0d12?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://aminebayar.dev"><img src="https://img.shields.io/badge/Portfolio-0b0d12?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</p>
+## 💼 Experience
+
+| Role | Where | When | Highlights |
+| --- | --- | --- | --- |
+| AI Engineering Summer Intern | ESPRIT | 2026 | LangGraph multi-agent system re-routing ED patient pathways; −20% simulated wait time |
+| AI Immersion Intern | ESPRIT | 2025 | CNN defect classifier (92% accuracy), SHAP/Grad-CAM explanations, RAG assistant over Eurocode |
+| Odoo Developer Intern | WeDo Consult | 2023 | Maintenance management system in Odoo ERP for 30 users |
+
+## 🛠️ Tech stack
+
+**AI / LLM**<br/>
+<img src="https://img.shields.io/badge/LangGraph-12151c?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/LangChain-12151c?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/TensorFlow-12151c?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/scikit--learn-12151c?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/FAISS-12151c?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
+<img src="https://img.shields.io/badge/pgvector-12151c?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
+<img src="https://img.shields.io/badge/Streamlit-12151c?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+
+**Languages & backend**<br/>
+<img src="https://img.shields.io/badge/Python-12151c?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-12151c?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Java-12151c?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/SQL-12151c?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/FastAPI-12151c?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Spring%20Boot-12151c?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Next.js-12151c?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+
+**Data & MLOps**<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-12151c?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MongoDB-12151c?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Docker-12151c?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/MLflow-12151c?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+<img src="https://img.shields.io/badge/Airflow-12151c?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-12151c?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+
+## 🌍 Languages
+
+Arabic (native) · English (bilingual) · French (working proficiency)
+
+<img src="assets/footer.svg" width="100%" alt="" />
