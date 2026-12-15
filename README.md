@@ -1,6 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1F3864&height=160&section=header&text=Mohamed%20Amine%20Bayar&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineering%20Student%20%C2%B7%20LLM%20Agents%20%C2%B7%20Retrieval%20%C2%B7%20Evaluation&descAlignY=60&descSize=16" width="100%" alt="Mohamed Amine Bayar, AI Engineering Student" />
 
 <p align="center">
+  <a href="https://aminebayar.dev"><img src="https://img.shields.io/badge/Portfolio-aminebayar.dev-1F3864?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: aminebayar.dev" /></a>
   <a href="https://linkedin.com/in/amine-bayar"><img src="https://img.shields.io/badge/LinkedIn-amine--bayar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mohamedamine.bayar@outlook.com"><img src="https://img.shields.io/badge/Email-Contact%20me-1F3864?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Open%20to-Final--year%20AI%20internship-2E7D32?style=for-the-badge" alt="Open to a final-year AI internship" />
