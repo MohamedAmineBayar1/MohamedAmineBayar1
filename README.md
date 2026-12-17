@@ -19,6 +19,19 @@ from data and retrieval, through LLM agents, to an API, a UI and a CI pipeline t
 
 ## 🚀 Featured projects
 
+### 🚑 [ED Flow](https://github.com/MohamedAmineBayar1/ed-flow)
+
+A discrete-event simulation of an emergency department in which **LangGraph** agents route patients
+by FRENCH triage level and adjust staffing live, compared with fixed rules on the same simulated patients.
+
+- A patient graph with a weighted priority score over the 6 FRENCH triage levels, plus a supervisor agent that opens triage posts,
+  starts team triage and moves patients between units, with every decision checked by guardrails.
+- Paired benchmark over **15 scenarios × 30 seeds** with 95% confidence intervals. On a normal day: average wait **−16%**,
+  time to triage **−49%**, critical patients seen on time **70% → 86%**; under overload the wait falls by 32–86%.
+- FastAPI + WebSocket backend and a React control room where staff accept or reject the agents' suggestions live.
+
+`Python` `LangGraph` `SimPy` `FastAPI` `React`
+
 ### 🩺 [Clinical Trial Matcher](https://github.com/MohamedAmineBayar1/clinical-trial-matcher)
 
 Matches a synthetic patient description to ClinicalTrials.gov trials, then judges every
@@ -50,7 +63,7 @@ name the show from its screenshots.
 
 | Role | Where | When | Highlights |
 | --- | --- | --- | --- |
-| AI Engineering Summer Intern | ESPRIT | 2026 | LangGraph multi-agent system re-routing ED patient pathways; −20% simulated wait time |
+| AI Engineering Summer Intern | ESPRIT | 2026 | LangGraph multi-agent system routing ED patients; −16% simulated wait, −49% time to triage over 15 scenarios |
 | AI Immersion Intern | ESPRIT | 2025 | CNN defect classifier (92% accuracy), SHAP/Grad-CAM explanations, RAG assistant over Eurocode |
 | Odoo Developer Intern | WeDo Consult | 2023 | Maintenance management system in Odoo ERP for 30 users |
 
@@ -71,6 +84,7 @@ name the show from its screenshots.
 <img src="https://img.shields.io/badge/Java-12151c?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/SQL-12151c?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/FastAPI-12151c?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/React-12151c?style=flat-square&logo=react&logoColor=white" alt="React" />
 <img src="https://img.shields.io/badge/Spring%20Boot-12151c?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/Next.js-12151c?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
 
