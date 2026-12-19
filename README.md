@@ -1,4 +1,4 @@
-<a href="https://aminebayar.dev"><img src="assets/banner.svg" width="100%" alt="Mohamed Amine Bayar, AI Engineer: LLM agents, retrieval and evaluation." /></a>
+<a href="https://aminebayar.dev"><img src="assets/banner.svg" width="100%" alt="Mohamed Amine Bayar, AI Engineer: LLM agents, retrieval, vision-language models and evaluation." /></a>
 
 <p align="center">
   <a href="https://aminebayar.dev"><img src="https://img.shields.io/badge/Portfolio-aminebayar.dev-ef3b2d?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0d12" alt="Portfolio: aminebayar.dev" /></a>
@@ -13,8 +13,10 @@ I'm an AI Engineering student at **ESPRIT** (Tunisia) who likes building AI syst
 from data and retrieval, through LLM agents, to an API, a UI and a CI pipeline that checks the numbers.
 
 - 🧠 I build **multi-agent LLM systems** with LangGraph and **RAG pipelines** with LangChain, FAISS and pgvector.
+- 👁️ I fine-tune small open **vision-language models** with **LoRA** on cheap cloud GPUs and check the gain on public benchmarks.
 - 📏 I care about **evaluation first**: a measured baseline, then every improvement shown as a delta.
-- 🏥 Recent focus: **AI for healthcare**, including emergency-department patient routing and clinical trial matching.
+- 🏥 Recent focus: **AI for healthcare and accessibility**: emergency-department patient routing, clinical trial matching,
+  and charts made readable for blind people.
 - 🎯 Looking for a **6-month end-of-studies (PFE) internship in AI engineering, from February 2027**.
 
 ## 🚀 Featured projects
@@ -31,6 +33,19 @@ by FRENCH triage level and adjust staffing live, compared with fixed rules on th
 - FastAPI + WebSocket backend and a React control room where staff accept or reject the agents' suggestions live.
 
 `Python` `LangGraph` `SimPy` `FastAPI` `React`
+
+### ♿ [Charts for Blind Readers](https://github.com/MohamedAmineBayar1/charts-for-blind-readers) · [model on Hugging Face](https://huggingface.co/frozen0/qwen3vl-2b-chartqa-lora)
+
+Give it a PDF: it finds each chart, extracts the data behind it as a table with a small
+vision-language model, writes a spoken-style summary and saves a report built for screen readers.
+
+- Chart detection with PyMuPDF (embedded images and vector drawings), then **Qwen3-VL-2B** for the table and the summary.
+- **LoRA fine-tuning** (PEFT) on 24k ChartQA training examples for about **$5** of cloud GPU (Modal).
+- Measured against a zero-shot baseline on ChartQA test: chart-to-table RMS-F1 **64.8 → 89.5** (+24.7, 95% CI +20.2 to +29.1);
+  question answering unchanged (79.3 → 79.9, not significant), reported as such.
+- Accessible HTML reports (real tables with headers, one heading per chart) plus a plain-text version.
+
+`Python` `PyTorch` `Hugging Face Transformers` `PEFT/LoRA` `PyMuPDF` `Modal` `pytest`
 
 ### 🩺 [Clinical Trial Matcher](https://github.com/MohamedAmineBayar1/clinical-trial-matcher)
 
@@ -72,6 +87,9 @@ name the show from its screenshots.
 **AI / LLM**<br/>
 <img src="https://img.shields.io/badge/LangGraph-12151c?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
 <img src="https://img.shields.io/badge/LangChain-12151c?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/PyTorch-12151c?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Hugging%20Face-12151c?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-12151c?style=flat-square" alt="LoRA / PEFT" />
 <img src="https://img.shields.io/badge/TensorFlow-12151c?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
 <img src="https://img.shields.io/badge/scikit--learn-12151c?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 <img src="https://img.shields.io/badge/FAISS-12151c?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
